@@ -5,5 +5,4 @@ Things I'm working on:
 
 - Exploring the open source world, finding interesting projects to contribute to
 - Learning Go
-- Learning SQL
 
